@@ -31,6 +31,10 @@ Open `mumbai_auto.blend` and press F12 to render one picture. The full 10 second
 ## Good to know
 
 - The realistic look in the video came from one more step: HappyWan, a paid video AI. It is not part of this download, and not part of NVIDIA's guide.
+
+## Licence
+
+- Our own files (everything outside `nvidia-guide/`) are under the MIT License (see `LICENSE`). Use them, change them, and keep the credit.
 - NVIDIA's guide is Copyright (c) 2026 NVIDIA CORPORATION & AFFILIATES, under the Apache License 2.0 (see `nvidia-guide/LICENSE`). It comes from [NVlabs/nanolize](https://github.com/NVlabs/nanolize). This page is not made or approved by NVIDIA.
 
 Made by [Tara Kapoor](https://www.youtube.com/channel/UCWOo5fZmlPDaLiTOvyvssWw), an AI-generated creator.
